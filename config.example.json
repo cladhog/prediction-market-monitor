@@ -1,0 +1,24 @@
+{
+  "polymarket": {
+    "enabled": true,
+    "min_spread": 0.03,
+    "min_liquidity": 5000
+  },
+  "kalshi": {
+    "enabled": false,
+    "api_key": "your-kalshi-api-key-here"
+  },
+  "min_spread": 0.03,
+  "min_liquidity": 5000,
+  "alerts": {
+    "telegram": {
+      "enabled": false,
+      "bot_token": "your-telegram-bot-token",
+      "chat_id": "your-telegram-chat-id"
+    },
+    "slack": {
+      "enabled": false,
+      "webhook_url": "https://hooks.slack.com/services/YOUR/WEBHOOK/URL"
+    }
+  }
+}
